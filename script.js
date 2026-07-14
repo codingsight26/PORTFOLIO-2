@@ -3,7 +3,7 @@
 const roles = [
     "Frontend Developer",
     "Web Designer",
-    "Full Stack Developer",
+    "Mern Stack Developer",
     "Problem Solver"
 ];
 
